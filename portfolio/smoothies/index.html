@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Usman Ali 75509 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Usman Ali 75509 | Portfolio Project | Smooth Smoothies</title>
+    <meta name="description" content="Dublin's finest smoothie store. Offering tasty alternatives to sugary and unhealthy snacks for busy, on-the-go, on-trend professionals.">
+
+    <!-- Preload large background image file below. -->
+    <link rel="preload" href="assets/img/smoothies-hero-image.jpg" as="image">
+
+    <!-- Link to Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Paste Google Fonts below -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Neucha&display=swap" rel="stylesheet">
+
+    <!-- Paste all CSS styles below -->
+    <style type="text/tailwindcss">
+
+        body {
+            font-family: "Neucha", sans-serif;
+        }
+
+        /* Hero: full-width background image with a dark overlay */
+        .hero {
+            @apply flex min-h-[70vh] w-full items-center justify-center px-8 py-24 text-center text-white;
+            background-image: linear-gradient(rgb(0 0 0 / 0.4), rgb(0 0 0 / 0.4)), url('assets/img/smoothies-hero-image.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            @apply text-6xl md:text-8xl font-normal;
+        }
+
+        .hero h2 {
+            @apply mt-6 text-2xl md:text-4xl font-normal;
+        }
+
+        /* Deckhead: single column */
+        .deckhead {
+            @apply w-full bg-white px-8 py-16 md:py-24 text-center;
+        }
+
+        .deckhead p {
+            @apply mx-auto max-w-3xl text-2xl md:text-4xl leading-snug text-slate-800;
+        }
+
+        /* Smoothie sections: two-column split layout */
+        .split {
+            @apply w-full px-8 py-16 md:px-12 md:py-20;
+        }
+
+        .split-inner {
+            @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-16;
+        }
+
+        .split h2 {
+            @apply text-4xl md:text-6xl font-normal;
+        }
+
+        .split p {
+            @apply mt-5 text-xl md:text-2xl leading-relaxed;
+        }
+
+        .split img {
+            @apply mx-auto block h-auto w-full max-w-md;
+        }
+
+        /* Image on the left from md up: swap column order */
+        .split-reverse .split-image {
+            @apply md:order-first;
+        }
+
+        /* Increased tracking for the Neucha font */
+        header h1, header h2, section h2 { letter-spacing: 2px; }
+        section p { letter-spacing: 1px; }
+
+    </style>
+     <!-- End of CSS styles -->
+
+</head>
+
+<body>
+
+    <!-- Hero block -->
+    <header class="hero">
+        <div>
+            <h1>Smooth Smoothies</h1>
+            <h2>Where flavour meets goodness.</h2>
+        </div>
+    </header>
+
+    <main>
+
+    <!-- Deckhead -->
+    <section class="deckhead">
+        <p>Our world-class smoothies are great at any time of the day and offer a tasty alternative to sugary and unhealthy snacks!</p>
+    </section>
+
+    <!-- Watermelon -->
+    <section class="split bg-rose-100 text-rose-950">
+        <div class="split-inner">
+            <div>
+                <h2>Watermelon Wonder</h2>
+                <p>Watermelon is a delicious and refreshing fruit that's also good for you. It is high in vitamin C, vitamin A and many healthy plant compounds, but contains only 60 calories per smoothie. And because watermelon has a high water content, this smoothie is hydrating and helps you feel full.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/img/watermelon.png" alt="Watermelon Wonder smoothie" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Apple -->
+    <section class="split split-reverse bg-green-100 text-green-950">
+        <div class="split-inner">
+            <div>
+                <h2>Apple Delight</h2>
+                <p>Apples are an awesome source of fibre and vitamin C. They also contain polyphenols, which can have numerous health benefits. Apples have been linked to a lower risk of heart disease because they contain soluble fibre that can help lower blood cholesterol. Studies have also shown that eating apples reduces the risk of type 2 diabetes.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/img/apple.png" alt="Apple Delight smoothie" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Blueberry -->
+    <section class="split bg-indigo-100 text-indigo-950">
+        <div class="split-inner">
+            <div>
+                <h2>Blueberry Surprise</h2>
+                <p>One of our top sellers. Blueberries are so tasty that many people consider them their favourite fruit. In fact, because they are low in calories and incredibly good for you. Blueberries are often labeled a superfood. Blueberries have the highest antioxidant capacity of all the popular fruits and vegetables.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/img/blueberry.png" alt="Blueberry Surprise smoothie" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lemon -->
+    <section class="split split-reverse bg-yellow-100 text-yellow-950">
+        <div class="split-inner">
+            <div>
+                <h2>Lemon Luxury</h2>
+                <p>Add zest to your day with our delicious Lemon Luxury smoothie. As a citrus fruit, lemons are high in vitamin C, which is a primary antioxidant that helps reduce your risk of cardiovascular disease and lowers blood pressure. Refreshing and energising - that's our Lemony Luxury smoothie!</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/img/lemon.png" alt="Lemon Luxury smoothie" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+</body>
+</html>
